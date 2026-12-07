@@ -41,13 +41,24 @@ jobs:
           plugin_achievements_display: detailed
           plugin_achievements_limit: 0
 
+      - name: Collect generated card
+        run: |
+          set -e
+          if [ -s dist/trophy.svg ]; then
+            echo "card already in dist"
+          else
+            src=$(find / -name "trophy.svg" -not -path "/proc/*" -not -path "/sys/*" 2>/dev/null | head -1)
+            echo "found: $src"
+            cp "$src" dist/trophy.svg
+          fi
+          ls -la dist/
+
       - name: Verify trophy file was created
         run: |
           if [ ! -s dist/trophy.svg ]; then
             echo "::error::trophy.svg was not generated"
             exit 1
           fi
-          ls -la dist/
 
       - name: Deploy to Output Branch
         uses: peaceiris/actions-gh-pages@v4
