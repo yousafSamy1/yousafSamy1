@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=2" width="100%" alt="Yousef Samy, Backend Developer"/>
+  <img src="assets/hero.svg?v=3" width="100%" alt="Yousef Samy, Backend Developer"/>
 </div>
 
 <p align="center">
