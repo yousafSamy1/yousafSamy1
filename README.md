@@ -39,7 +39,7 @@ Backend developer working mainly in PHP and Laravel: REST APIs, database design,
 <table>
   <tr>
     <td align="center" width="92"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="44" height="44" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
-    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=mssql&theme=dark" width="44" height="44" alt="SQL Server"/><br/><sub><b>SQL Server</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=mssql&theme=light" width="44" height="44" alt="SQL Server"/><br/><sub><b>SQL Server</b></sub></td>
     <td align="center" width="92"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="44" height="44" alt="SQLite"/><br/><sub><b>SQLite</b></sub></td>
   </tr>
 </table>
