@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-v2.svg" width="100%" alt="Yousef Samy, Backend Developer"/>
+  <img src="assets/hero-v3.svg" width="100%" alt="Yousef Samy, Backend Developer"/>
 </div>
 
 <p align="center">
@@ -15,8 +15,8 @@
 
 Backend developer working mainly in PHP and Laravel: REST APIs, database design, and the unglamorous parts that keep a system reliable under real users. I build systems end to end, from the schema and the API to the interface, and I teach database and programming labs as a teaching assistant.
 
-- MSc Computer Science, Cairo University (in progress)
-- BSc Management Information Systems, Egyptian Russian University
+- **MSc Computer Science** · Cairo University (in progress)
+- **BSc Management Information Systems** · Egyptian Russian University
 - Based in Egypt
 
 ## Skills
@@ -82,10 +82,10 @@ Backend developer working mainly in PHP and Laravel: REST APIs, database design,
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[BiteHub](https://github.com/yousafSamy1/BiteHub)** | Multi-tenant cloud kitchen and catering marketplace: ordering, meal-plan subscriptions, settlement engine, admin back office, plus a Flutter app | Laravel, MySQL, REST API, Paymob, Google Maps API |
-| **[Hotel Booking System](https://github.com/yousafSamy1/Hotel-Booking-System)** | Hotel reservation platform with role-based access, secure auth and payments | Laravel, Stripe, MySQL, SQL Server |
-| **[ERU AdmitAssist](https://github.com/yousafSamy1/ERU-AdmitAssist)** | AI-powered university admission system and academic advisor chatbot | Laravel, FastAPI, RAG, Pinecone |
-| **[Attar AIS Pro](https://github.com/yousafSamy1/ATTAR-AIS)** | Desktop accounting and ERP system for specialty retail, with double-entry ledgers and inventory | Python, PyQt6, SQLite |
+| **[BiteHub](https://github.com/yousafSamy1/BiteHub)** | Multi-tenant cloud kitchen and catering marketplace: ordering, meal-plan subscriptions, settlement engine and admin back office, with a Flutter app | Laravel &#183; MySQL &#183; REST API &#183; Paymob &#183; Google Maps API |
+| **[Hotel Booking System](https://github.com/yousafSamy1/Hotel-Booking-System)** | Hotel reservations with role-based access, secure auth and payments | Laravel &#183; Stripe &#183; MySQL &#183; SQL Server |
+| **[ERU AdmitAssist](https://github.com/yousafSamy1/ERU-AdmitAssist)** | AI-powered university admission system and academic advisor chatbot | Laravel &#183; FastAPI &#183; RAG &#183; Pinecone |
+| **[Attar AIS Pro](https://github.com/yousafSamy1/ATTAR-AIS)** | Desktop accounting and ERP system for specialty retail, with double-entry ledgers and inventory | Python &#183; PyQt6 &#183; SQLite |
 
 ## GitHub Stats
 
