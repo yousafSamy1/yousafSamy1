@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Yousef Samy, backend developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Yousef Samy, backend developer">
   <title>Yousef Samy, backend developer</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -20,46 +20,45 @@
       <stop offset="0" stop-color="#22D3EE" stop-opacity="0.18"/>
       <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1.4" cy="1.4" r="1.1" fill="#7DD3FC" fill-opacity="0.085"/>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#7DD3FC" fill-opacity="0.085"/>
     </pattern>
-    <clipPath id="round"><rect x="0" y="0" width="1280" height="320" rx="16" ry="16"/></clipPath>
+    <clipPath id="round"><rect x="0" y="0" width="1200" height="400" rx="18" ry="18"/></clipPath>
   </defs>
   <g clip-path="url(#round)">
-    <rect width="1280" height="320" fill="url(#bg)"/>
-    <rect width="1280" height="320" fill="url(#dots)"/>
-    <ellipse cx="1060" cy="0" rx="380" ry="250" fill="url(#glow)"/>
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#dots)"/>
+    <ellipse cx="990" cy="0" rx="380" ry="300" fill="url(#glow)"/>
 
-    <!-- system lattice motif -->
-    <g stroke="#7DD3FC" stroke-opacity="0.11" stroke-width="1" fill="none">
-      <path d="M898 118 L988 118 M988 118 L1078 118 M1078 118 L1168 118
-               M898 178 L988 178 M988 178 L1078 178 M1078 178 L1168 178
-               M898 238 L988 238 M988 238 L1078 238
-               M898 118 L898 178 M988 178 L988 238 M1078 118 L1078 178 M1168 118 L1168 178
-               M988 118 L988 178 M1078 178 L1078 238"/>
+    <g stroke="#7DD3FC" stroke-opacity="0.11" stroke-width="1.2" fill="none">
+      <path d="M880 148 L970 148 M970 148 L1060 148 M1060 148 L1150 148
+               M880 222 L970 222 M970 222 L1060 222 M1060 222 L1150 222
+               M880 296 L970 296 M970 296 L1060 296
+               M880 148 L880 222 M970 222 L970 296 M1060 148 L1060 222 M1150 148 L1150 222
+               M970 148 L970 222 M1060 222 L1060 296"/>
     </g>
     <g fill="#7DD3FC" fill-opacity="0.3">
-      <circle cx="898" cy="118" r="2.6"/><circle cx="898" cy="178" r="2.6"/><circle cx="898" cy="238" r="2.6"/>
-      <circle cx="988" cy="238" r="2.6"/><circle cx="1168" cy="178" r="2.6"/><circle cx="1078" cy="238" r="2.6"/>
+      <circle cx="880" cy="148" r="3.2"/><circle cx="880" cy="222" r="3.2"/><circle cx="880" cy="296" r="3.2"/>
+      <circle cx="970" cy="296" r="3.2"/><circle cx="1150" cy="222" r="3.2"/><circle cx="1060" cy="296" r="3.2"/>
     </g>
-    <circle cx="988" cy="178" r="3.2" fill="#7DD3FC" fill-opacity="0.55"/>
-    <circle cx="1168" cy="118" r="3.2" fill="#7DD3FC" fill-opacity="0.55"/>
-    <circle cx="1078" cy="178" r="4.6" fill="#22D3EE" fill-opacity="0.9"/>
-    <circle cx="1078" cy="178" r="13" fill="#22D3EE" fill-opacity="0.13"/>
-    <circle cx="1078" cy="178" r="26" fill="#22D3EE" fill-opacity="0.05"/>
-    <circle cx="988" cy="118" r="3.2" fill="#E2F3FA" fill-opacity="0.55"/>
+    <circle cx="970" cy="222" r="4" fill="#7DD3FC" fill-opacity="0.5"/>
+    <circle cx="1150" cy="148" r="4" fill="#7DD3FC" fill-opacity="0.5"/>
+    <circle cx="1060" cy="222" r="5.6" fill="#22D3EE" fill-opacity="0.9"/>
+    <circle cx="1060" cy="222" r="16" fill="#22D3EE" fill-opacity="0.13"/>
+    <circle cx="1060" cy="222" r="32" fill="#22D3EE" fill-opacity="0.05"/>
+    <circle cx="970" cy="148" r="4" fill="#E2F3FA" fill-opacity="0.5"/>
 
-    <rect x="0" y="0" width="5" height="320" fill="url(#edge)"/>
-    <rect x="856" y="72" width="1" height="176" fill="#FFFFFF" fill-opacity="0.07"/>
+    <rect x="0" y="0" width="6" height="400" fill="url(#edge)"/>
+    <rect x="836" y="96" width="1" height="208" fill="#FFFFFF" fill-opacity="0.07"/>
 
     <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
-      <rect x="72" y="68" width="28" height="3" rx="1.5" fill="#22D3EE"/>
-      <text x="114" y="76" font-size="13.5" font-weight="700" letter-spacing="3.6" fill="#22D3EE">BACKEND ENGINEER</text>
-      <text x="70" y="158" font-size="66" font-weight="700" letter-spacing="-1.7" fill="#F4F8FC">Yousef Samy</text>
-      <text x="72" y="200" font-size="21" fill="#7DD3FC" letter-spacing="0.3">PHP · Laravel · MySQL · REST APIs</text>
-      <rect x="72" y="226" width="440" height="1" fill="url(#fade)"/>
-      <text x="72" y="260" font-size="16.5" fill="#93A7BD">MSc Computer Science, Cairo University · Teaching Assistant at ERU · Egypt</text>
+      <rect x="56" y="86" width="30" height="4" rx="2" fill="#22D3EE"/>
+      <text x="100" y="96" font-size="19" font-weight="700" letter-spacing="4.6" fill="#22D3EE">BACKEND ENGINEER</text>
+      <text x="54" y="204" font-size="92" font-weight="700" letter-spacing="-2.4" fill="#F4F8FC">Yousef Samy</text>
+      <text x="56" y="258" font-size="29" fill="#7DD3FC" letter-spacing="0.3">PHP · Laravel · MySQL · REST APIs</text>
+      <rect x="56" y="294" width="520" height="1.4" fill="url(#fade)"/>
+      <text x="56" y="344" font-size="24" fill="#93A7BD">MSc Computer Science, Cairo University · Teaching Assistant at ERU</text>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" ry="16" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="18" ry="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
 </svg>
