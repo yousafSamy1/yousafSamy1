@@ -34,7 +34,10 @@
 ```yaml
 yousef:
   role: "Backend PHP Laravel Developer"
-  education: "MIS Graduate @ Egyptian Russian University"
+  education:
+    - "MSc Computer Science @ Cairo University"
+    - "BSc Management Information Systems @ Egyptian Russian University"
+  teaching: "Teaching Assistant @ Egyptian Russian University"
   focus:
     - Laravel & REST API Development
     - Database Design (MySQL & SQL Server) & System Architecture
@@ -103,31 +106,41 @@ yousef:
 <tr>
 <td width="50%" valign="top">
 
-### 🍔 BiteHub
-Cloud Kitchen Marketplace & Catering Platform
+### 🍔 <a href="https://github.com/yousafSamy1/BiteHub">BiteHub</a>
+Multi-tenant cloud kitchen & catering marketplace
 
 `Laravel` `MySQL` `REST API` `Paymob` `Google Maps API`
 
 </td>
 <td width="50%" valign="top">
 
-### 🏨 Hotel Booking System
-Laravel Hotel Reservation Platform
+### 🏨 <a href="https://github.com/yousafSamy1/Hotel-Booking-System">Hotel Booking System</a>
+Laravel hotel reservation platform
 
 `Laravel` `Stripe` `MySQL` `SQL Server`
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 <a href="https://github.com/yousafSamy1/ERU-AdmitAssist">ERU AdmitAssist</a>
+AI-powered university admission system & academic advisor chatbot
+
+`Laravel` `FastAPI` `Python` `RAG` `Pinecone`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌿 <a href="https://github.com/yousafSamy1/ATTAR-AIS">Attar AIS Pro</a>
+Desktop accounting & ERP system for specialty retail
+
+`Python` `PyQt6` `SQLite`
+
+</td>
+</tr>
 </table>
 
-</div>
-
-<br/>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/yousafSamy1/yousafSamy1/output/trophy.svg"/>
 </div>
 
 <br/>
@@ -141,10 +154,6 @@ Laravel Hotel Reservation Platform
 
 <div align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com?user=yousafSamy1&theme=tokyonight&hide_border=true&background=0D1117"/>
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yousafSamy1&theme=react-dark&hide_border=true&bg_color=0D1117"/>
 </div>
 
 <br/>
