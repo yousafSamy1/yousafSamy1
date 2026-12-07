@@ -21,40 +21,62 @@ Backend developer working mainly in PHP and Laravel: REST APIs, database design,
 
 ## Skills
 
-**Backend and APIs**
+### Backend and APIs
 
-![PHP](https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=7DD3FC)
-![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=7DD3FC)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-0F172A?style=flat-square&logo=swagger&logoColor=7DD3FC)
-![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=7DD3FC)
-![Postman](https://img.shields.io/badge/Postman-0F172A?style=flat-square&logo=postman&logoColor=7DD3FC)
+<table>
+  <tr>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="44" height="44" alt="PHP"/><br/><sub><b>PHP</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="44" height="44" alt="Laravel"/><br/><sub><b>Laravel</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="44" height="44" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="44" height="44" alt="Postman"/><br/><sub><b>Postman</b></sub></td>
+  </tr>
+</table>
 
-**Databases**
+<br/>
 
-![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=7DD3FC)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-0F172A?style=flat-square&logo=microsoftsqlserver&logoColor=7DD3FC)
-![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=7DD3FC)
+### Databases
 
-**Frontend**
+<table>
+  <tr>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="44" height="44" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=mssql&theme=dark" width="44" height="44" alt="SQL Server"/><br/><sub><b>SQL Server</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="44" height="44" alt="SQLite"/><br/><sub><b>SQLite</b></sub></td>
+  </tr>
+</table>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=7DD3FC)
-![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=7DD3FC)
-![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=7DD3FC)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0F172A?style=flat-square&logo=bootstrap&logoColor=7DD3FC)
-![Tailwind](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=7DD3FC)
-![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=7DD3FC)
+<br/>
 
-**Languages and tools**
+### Frontend
 
-![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=7DD3FC)
-![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=7DD3FC)
-![C#](https://img.shields.io/badge/C%23-0F172A?style=flat-square&logo=csharp&logoColor=7DD3FC)
-![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=7DD3FC)
-![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=7DD3FC)
-![VS Code](https://img.shields.io/badge/VS%20Code-0F172A?style=flat-square&logo=visualstudiocode&logoColor=7DD3FC)
-![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=7DD3FC)
+<table>
+  <tr>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="44" height="44" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="44" height="44" alt="CSS3"/><br/><sub><b>CSS3</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="44" height="44" alt="Bootstrap"/><br/><sub><b>Bootstrap</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="44" height="44" alt="Tailwind"/><br/><sub><b>Tailwind</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React"/><br/><sub><b>React</b></sub></td>
+  </tr>
+</table>
+
+<br/>
+
+### Languages and tools
+
+<table>
+  <tr>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="44" height="44" alt="Python"/><br/><sub><b>Python</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="44" height="44" alt="C++"/><br/><sub><b>C++</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="44" height="44" alt="C#"/><br/><sub><b>C#</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="Git"/><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="44" height="44" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="44" height="44" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
+    <td align="center" width="92"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
+  </tr>
+</table>
 
 **Currently learning:** Docker, microservices, system design, CI/CD
+
 
 ## Featured Projects
 
