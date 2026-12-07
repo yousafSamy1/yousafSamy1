@@ -75,6 +75,8 @@ Backend developer working mainly in PHP and Laravel: REST APIs, database design,
   </tr>
 </table>
 
+<br/>
+
 **Currently learning:** Docker, microservices, system design, CI/CD
 
 
